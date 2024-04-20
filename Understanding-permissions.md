@@ -1,4 +1,4 @@
-````
+
 | Permission | File Type | Owner | Group | Others | Explanation|
 |--|--|--|--|--|--|
 | -rwxr-xr-x | Regular file | Read, Write, Execute | Read, Execute | Read, Execute | Owner has read, write, and execute permissions. Group and others have read and execute permissions|
