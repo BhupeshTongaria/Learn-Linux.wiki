@@ -1,7 +1,7 @@
 Welcome to the Learn-Bash wiki!
 
 
-cd	        Change directory. Used to navigate between directories.
+cd	        Change directory. Used to navigate between directories. /n
 ls	        List files and directories in the current directory.
 pwd	        Print working directory. Shows the current directory path.
 cp	        Copy files and directories.
