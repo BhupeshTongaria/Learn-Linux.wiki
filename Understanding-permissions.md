@@ -6,7 +6,7 @@
 | drwxr-xr-x | Directory | Read, Write, Execute | Read, Execute | Read, Execute | Owner has read, write, and execute permissions (can create, delete, and modify files). Group and others have read and execute permissions (can list directory contents and access files within)|
 
 
-d: Indicates a directory.
+d: Indicates a directory. /n
 -: Indicates a regular file.
 r: Read permission.
 w: Write permission.
