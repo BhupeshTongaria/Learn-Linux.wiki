@@ -1,4 +1,4 @@
-
+````
 | Permission | File Type | Owner | Group | Others | Explanation|
 |--|--|--|--|--|--|
 | -rwxr-xr-x | Regular file | Read, Write, Execute | Read, Execute | Read, Execute | Owner has read, write, and execute permissions. Group and others have read and execute permissions|
@@ -7,7 +7,7 @@
 
 
 d: Indicates a directory. 
--: Indicates a regular file.
-r: Read permission.
+`-: Indicates a regular file.`
+`r: Read permission.`
 w: Write permission.
 x: Execute permission.
