@@ -7,7 +7,6 @@
 
 
 d: Indicates a directory. 
-
 -: Indicates a regular file.
 r: Read permission.
 w: Write permission.
