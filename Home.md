@@ -22,8 +22,6 @@ Shell scripting involves creating text files containing shell commands.
 ---
 ### Basic Shell Commands:
 
-### Basic Shell Commands:
-
 - **cd**: Change directory. Used to navigate between directories.
 - **ls**: List files and directories in the current directory.
 - **ls -l**: List files and directories in long format.
