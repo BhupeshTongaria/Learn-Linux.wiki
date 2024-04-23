@@ -24,7 +24,7 @@ Shell scripting involves creating text files containing shell commands.
 
 - **cd**: Change directory. Used to navigate between directories.
 - **ls**: List files and directories in the current directory.
-- **ls -l**: List files and directories in long format.
+- **ls -l**: displaying detailed information including permissions, ownership, size, and modification date/time, each entry on a separate line.
 - **pwd**: Print working directory. Shows the current directory path.
 - **cp**: Copy files and directories.
 - **mv**: Move or rename files and directories.
