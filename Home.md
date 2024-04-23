@@ -1,33 +1,4 @@
 Welcome to the Learn-Bash wiki!
-
-### Basic Shell Commands:
-
-- **cd**: Change directory. Used to navigate between directories.
-- **ls**: List files and directories in the current directory.
-- **pwd**: Print working directory. Shows the current directory path.
-- **cp**: Copy files and directories.
-- **mv**: Move or rename files and directories.
-- **rm**: Remove files and directories.
-- **mkdir**: Make directory. Creates a new directory.
-- **rmdir**: Remove directory. Deletes an empty directory.
-- **touch**: Create empty files or update file timestamps.
-- **cat**: Concatenate and display files' contents.
-- **echo**: Print text or variables to the terminal.
-- **grep**: Search for specific patterns in files.
-- **sed**: Stream editor. Used for text manipulation.
-- **awk**: Pattern scanning and text processing tool.
-- **sort**: Sort lines of text files.
-- **uniq**: Filter adjacent matching lines from input.
-- **chmod**: Change file permissions.
-- **chown**: Change file ownership.
-- **ps**: Display information about running processes.
-- **kill**: Terminate processes or send signals to processes.
-- **jobs**: List active jobs.
-- **bg**: Move a job to the background.
-- **fg**: Bring a job to the foreground.
-- **tar**: Archive files into a tarball.
-- **gzip/gunzip**: Compress or decompress files.
-
 ### Shell Scripting:
 
 Shell scripting involves creating text files containing shell commands.
@@ -49,5 +20,71 @@ Shell scripting involves creating text files containing shell commands.
 - **zsh**: The Z shell, known for its powerful features and customization options.
 
 ---
+### Basic Shell Commands:
+
+cd	        Change directory. Used to navigate between directories.
+ls	        List files and directories in the current directory.
+ls -l
+pwd	        Print working directory. Shows the current directory path.
+cp	        Copy files and directories.
+mv	        Move or rename files and directories.
+rm	        Remove files and directories.
+mkdir	    Make directory. Creates a new directory.
+rmdir	    Remove directory. Deletes an empty directory.
+touch	    Create empty files or update file timestamps.
+cat	        Concatenate and display files' contents.
+echo	    Print text or variables to the terminal.
+printf      print stuff
+grep	    Search for specific patterns in files.
+sed	        Stream editor. Used for text manipulation.
+awk	        Pattern scanning and text processing tool.
+sort	    Sort lines of text files.
+uniq	    Filter adjacent matching lines from input.
+chmod	    Change file permissions.
+chmod u+x [Filename] : adds execute permission to the file for the user.
+chown	    Change file ownership.
+ps	        Display information about running processes.
+kill	    Terminate processes or send signals to processes.
+jobs	    List active jobs.
+bg	        Move a job to the background.
+fg	        Bring a job to the foreground.
+tar	        Archive files into a tarball.
+gzip/gunzip	Compress or decompress files.
+head -n 5 [file.txt/.svc/xl] : show the  first 5 lines of the file 
+nano [filename.sh] : create a new file and enter the details in it 
+shellcheck [filename] : to check the shell file for any errors
+
+
+-rwxr-xr-x	
+-rw-r--r--	
+drwxr-xr-x	
+d: Indicates a directory
+-: Indicates a regular file
+r: Read permission
+w: Write permission
+x: Execute permission
+
+
+How to use Variables :
+variable_name=variable_value : assign the value to a variable
+echo $variable_name : call the variable 
+[Shell does not have data types , they store strings] 
+
+export MY_VARIABLE="Hello": sets a variable as an environment variable, making it available to child processes.
+
+
+
+Code snipet of a BASH/shell script [.sh file]
+
+if [ 10 -gt 5 ]; then
+    echo "10 is greater than 5"
+else
+    echo "10 is not greater than 5"
+fi
+
+
+
+
+
 
 Feel free to adjust the formatting as needed for your wiki. Let me know if you need further modifications!
