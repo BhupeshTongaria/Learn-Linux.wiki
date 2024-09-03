@@ -1,17 +1,5 @@
 Welcome to the Learn-Bash wiki!
 
-## Linux, Shell, Bash
-### Linux:
-What: An open-source operating system kernel.
-Function: Manages hardware and provides the base for various Linux distributions.
-### Shell:
-What: A command-line interface that interacts with the operating system.
-Function: Interprets and executes user commands; examples include Bash, sh, and zsh.
-### Bash:
-What: A specific shell (Bourne Again Shell).
-Function: An enhanced version of the Bourne Shell with additional features; commonly used in Linux.
-
-
 # Shell Scripting:
 
 Shell scripting involves creating text files containing shell commands.
