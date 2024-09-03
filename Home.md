@@ -81,10 +81,3 @@ fi
 ```
 
 This script checks if 10 is greater than 5 and prints the appropriate message.
-
-
-
-
-
-
-Feel free to adjust the formatting as needed for your wiki. Let me know if you need further modifications!
