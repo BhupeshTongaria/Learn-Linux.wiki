@@ -12,7 +12,7 @@ What: A specific shell (Bourne Again Shell).
 Function: An enhanced version of the Bourne Shell with additional features; commonly used in Linux.
 
 
-### Shell Scripting:
+# Shell Scripting:
 
 Shell scripting involves creating text files containing shell commands.
 
