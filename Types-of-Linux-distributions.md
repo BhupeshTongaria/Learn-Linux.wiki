@@ -1,6 +1,4 @@
 
-<h3><strong>📌 Summary Table</strong></h3>
-
 Base | Distros
 -- | --
 Debian | Ubuntu, Kali, Pop!_OS, Linux Mint
